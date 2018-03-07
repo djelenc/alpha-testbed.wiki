@@ -1,4 +1,4 @@
-# Getting started
+# A general overview
 
 This page (i) describes the idea behind the Alpha Testbed and (ii) provides a few pointers on how work with it. If you are interested in using ATB, this should be the first page to read.
 
