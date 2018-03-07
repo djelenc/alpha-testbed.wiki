@@ -1,13 +1,12 @@
 # Getting started
 
-**Abstract.** This page (i) describes the idea behind the Alpha Testbed and (ii) provides a few pointers on how work with it. If you are interested in using ATB, this should be the first page to read.
+This page (i) describes the idea behind the Alpha Testbed and (ii) provides a few pointers on how work with it. If you are interested in using ATB, this should be the first page to read.
 
 ## 1 Introduction
 
 The Alpha Testbed (ATB) is a tool for benchmarking trust models. It can evaluate a trust model, while
  
-* not requiring that its owner (i.e. agent that is using it) makes any decisions (such as with whom to interact next, or who to ask for opinions), and by 
-
+ * not requiring that its owner (i.e. agent that is using it) makes any decisions (such as with whom to interact next, or who to ask for opinions), and by 
 * not requiring that the tested trust model estimates trust on a predefined domain (such as for instance the interval [0, 1]; ATB, however, does require that trust is estimated with comparable values, i.e. that one can say that it trust agent A more than agent B). 
 
 ## 2 General overview
@@ -22,7 +21,7 @@ Finally, the metrics ([accuracy](../blob/master/src/main/java/atb/interfaces/Acc
 
 The mechanism that connects the scenario, the trust model and the metrics, is called the **Evaluation Protocol**. This component is described in more detail below. The following diagram shows the relationship between these concepts.
 
-TODO: add the an image
+![High-level architecture of ATB](fig1.png "High-level architecture of ATB")
 
 ## 3 Evaluation Protocols 
 
